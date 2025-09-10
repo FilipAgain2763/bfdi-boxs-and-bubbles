@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://cmofum4g34h0y"]
+
+[ext_resource type="Script" uid="uid://br8nsy7lqcfd7" path="res://movement.gd" id="1_5hxhu"]
+[ext_resource type="Texture2D" uid="uid://cufda83dagcmt" path="res://dg3v6t2-ee0a07ff-4ec8-4a0a-8112-064cffc2ba3c.png" id="1_g37vs"]
+[ext_resource type="Texture2D" uid="uid://dsdixyjdwjher" path="res://icon.svg" id="2_iwcvm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5hxhu"]
+size = Vector2(167, 122)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bw3jf"]
+size = Vector2(128.163, 125.322)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+position = Vector2(575, 325)
+slide_on_ceiling = false
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(1, 3)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_g37vs")
+script = ExtResource("1_5hxhu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(30.5, 3)
+shape = SubResource("RectangleShape2D_5hxhu")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(754.5, 659.5)
+scale = Vector2(18.4609, 1.86719)
+texture = ExtResource("2_iwcvm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(754, 658)
+scale = Vector2(18.4609, 1.86719)
+shape = SubResource("RectangleShape2D_bw3jf")
